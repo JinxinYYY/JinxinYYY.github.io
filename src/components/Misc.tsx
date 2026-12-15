@@ -16,6 +16,7 @@ export function Misc() {
           and Mangpai (<span lang="zh-Hans">盲派</span>) schools.
         </p>
         <p>Another interest of mine is trading options on U.S. stocks.</p>
+        <p>If any of these topics interest you too, I’d love to hear from you!</p>
       </div>
       <h2 className="group-title">Contact &amp; profiles</h2>
       <ProfileLinks expanded />
