@@ -17,8 +17,7 @@ export function Misc() {
           and Mangpai (<span lang="zh-Hans">盲派</span>) schools.
         </p>
         <p>
-          I trade options on U.S. stocks and study how different options strategies perform as
-          volatility changes and expiration approaches.
+          I trade options on U.S. stocks. I’m also interested in studying bond and cryptocurrency markets.
         </p>
         <p>
           If you’d like to chat about any of these topics or my{" "}
