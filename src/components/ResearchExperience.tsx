@@ -57,6 +57,18 @@ export function ResearchExperience() {
           })}
         </div>
         <div className="education-block">
+          <SectionHeading title="Industry Experience" />
+          <div className="experience-list">
+            <article className="experience-card">
+              <h3 style={{ paddingRight: 0 }}>Changjiang Securities</h3>
+              <p className="experience-meta">Upcoming Internship</p>
+              <div className="experience-facts">
+                <p><strong>Area of Interest:</strong> Developing low-latency trading systems in C++</p>
+              </div>
+            </article>
+          </div>
+        </div>
+        <div className="education-block">
           <SectionHeading
             title="Education Experience"
           />
