@@ -1,11 +1,11 @@
-import { SectionHeading } from "./SectionHeading";
+import { ProfileLinks } from "./ProfileLinks";
 
 export function Misc() {
   return (
-    <section className="section" id="misc">
-      <div className="container">
-        <SectionHeading title="Misc" />
-      </div>
+    <section className="wrap page" id="misc">
+      <h1>Misc</h1>
+      <h2 className="group-title">Contact &amp; profiles</h2>
+      <ProfileLinks expanded />
     </section>
   );
 }

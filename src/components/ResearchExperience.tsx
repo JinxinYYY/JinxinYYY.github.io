@@ -1,104 +1,88 @@
+import { Building2 } from "lucide-react";
 import { education, experiences } from "../data/portfolio";
-import { SectionHeading } from "./SectionHeading";
 
 function institutionLogo(institution: string) {
   if (institution.includes("Leeds")) {
-    return { src: "/logos/leeds-tower.svg", alt: "University of Leeds Parkinson Tower mark", variant: "leeds" };
+    return "/logos/leeds-tower.svg";
   }
   if (institution.includes("Irvine")) {
-    return { src: "/logos/uci.png", alt: "UC Irvine logo", variant: "uci" };
+    return "/logos/uci.png";
   }
   if (institution.includes("Santa Cruz")) {
-    return { src: "/logos/ucsc.jpg", alt: "University of California seal", variant: "ucsc" };
+    return "/logos/ucsc.jpg";
   }
-  return { src: "/logos/swjtu.png", alt: "Southwest Jiaotong University logo", variant: "swjtu" };
+  return "/logos/swjtu.png";
+}
+
+function Logo({ name }: { name: string }) {
+  return (
+    <div className="institution-mark">
+      <img src={institutionLogo(name)} alt="" loading="lazy" width="56" height="56" />
+    </div>
+  );
 }
 
 export function ResearchExperience() {
   return (
-    <section className="section" id="experience">
-      <div className="container">
-        <SectionHeading
-          title="Research Experience"
-        />
-        <div className="experience-list">
-          {experiences.map((item) => {
-            const logo = institutionLogo(item.institution);
-            return (
-              <article className="experience-card" key={`${item.institution}-${item.role}`}>
-                <img
-                  className={`experience-logo experience-logo--${logo.variant}`}
-                  src={logo.src}
-                  alt={logo.alt}
-                  loading="lazy"
-                />
-                <h3>{item.institution}</h3>
-                <p className="experience-meta">
-                  <time>{item.period}</time>
-                  <span aria-hidden="true">·</span>
-                  <span>{item.role}</span>
-                </p>
-                <div className="experience-facts">
-                  <p><strong>Research Area:</strong> {item.researchArea}</p>
-                  <p>
-                    <strong>Supervisor:</strong>{" "}
-                    {item.supervisors.map((supervisor, index) => (
-                      <span key={supervisor.name}>
-                        {index > 0 && " and "}
-                        <a href={supervisor.url} target="_blank" rel="noreferrer">
-                          {supervisor.name}
-                        </a>
-                      </span>
-                    ))}
-                  </p>
-                </div>
-              </article>
-            );
-          })}
-        </div>
-        <div className="education-block">
-          <SectionHeading title="Industry Experience" />
-          <div className="experience-list">
-            <article className="experience-card">
-              <h3 style={{ paddingRight: 0 }}>Changjiang Securities</h3>
-              <p className="experience-meta">Upcoming Internship</p>
-              <div className="experience-facts">
-                <p><strong>Area of Interest:</strong> Developing low-latency trading systems in C++</p>
-              </div>
-            </article>
-          </div>
-        </div>
-        <div className="education-block">
-          <SectionHeading
-            title="Education Experience"
-          />
-          <div className="experience-list">
-            {education.map((item) => {
-              const logo = institutionLogo(item.institution);
-              return (
-                <article className="experience-card education-card" key={item.institution}>
-                  <img
-                    className={`experience-logo education-logo experience-logo--${logo.variant}`}
-                    src={logo.src}
-                    alt={logo.alt}
-                    loading="lazy"
-                  />
-                  <h3>{item.institution}</h3>
-                  <p className="experience-meta">
-                    <time>{item.period}</time>
-                    <span aria-hidden="true">·</span>
-                    <span>Undergraduate</span>
-                  </p>
-                  <div className="experience-facts education-facts">
-                    <p>{item.degree}</p>
-                    {item.gpa && <p><strong>GPA:</strong> {item.gpa}</p>}
-                  </div>
-                </article>
-              );
-            })}
-          </div>
-        </div>
+    <div className="wrap page" id="experience">
+      <div className="page-head">
+        <h1>Experience</h1>
+        <nav className="jump" aria-label="Experience sections">
+          <a href="#research">Research</a>
+          <a href="#industry">Industry</a>
+          <a href="#education">Education</a>
+        </nav>
       </div>
-    </section>
+
+      <section id="research">
+        <h2 className="group-title">Research Experience</h2>
+        {experiences.map((item) => (
+          <article className="entry" key={item.institution}>
+            <Logo name={item.institution} />
+            <h3>{item.institution}</h3>
+            <p className="period">{item.period}</p>
+            <p className="role">{item.role}</p>
+            <div className="facts">
+              <p>{item.researchArea}</p>
+              <p className="supervisors">
+                {item.supervisors.length > 1 ? "Supervisors" : "Supervisor"}{" · "}
+                {item.supervisors.map((supervisor, index) => (
+                  <span key={supervisor.name}>
+                    {index > 0 && " and "}
+                    <a href={supervisor.url} target="_blank" rel="noreferrer">{supervisor.name}</a>
+                  </span>
+                ))}
+              </p>
+            </div>
+          </article>
+        ))}
+      </section>
+
+      <section id="industry">
+        <h2 className="group-title">Industry Experience</h2>
+        <article className="entry">
+          <div className="institution-mark industry-mark"><Building2 size={30} strokeWidth={1.5} /></div>
+          <h3>Changjiang Securities</h3>
+          <p className="role">Upcoming Internship</p>
+          <p className="facts">Area of interest · Developing low-latency trading systems in C++</p>
+        </article>
+      </section>
+
+      <section id="education">
+        <h2 className="group-title">Education</h2>
+        {education.map((item) => (
+          <article className="entry" key={item.institution}>
+            <Logo name={item.institution} />
+            <h3>{item.institution}</h3>
+            <p className="period">{item.period}</p>
+            <p className="role">Undergraduate</p>
+            <div className="facts">
+              <p>{item.degree}</p>
+              {item.gpa && <p>GPA {item.gpa}</p>}
+            </div>
+          </article>
+        ))}
+      </section>
+    </div>
   );
 }

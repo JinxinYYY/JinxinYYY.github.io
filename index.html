@@ -3,7 +3,12 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#f7f9fc" />
+    <script>
+      const preferred = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      let theme = preferred;
+      try { theme = localStorage.getItem("theme") || preferred; } catch {}
+      document.documentElement.dataset.theme = theme;
+    </script>
     <meta name="author" content="Jinxin Yang" />
     <meta
       name="description"
