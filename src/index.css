@@ -211,6 +211,8 @@ section:target > .group-title { color: var(--accent); }
 .citation > div { background: var(--tint); border-radius: 10px; padding: 10px 20px 20px; }
 .citation button { min-height: 44px; gap: 7px; margin-left: auto; font-size: .9rem; color: var(--accent); }
 .citation pre { font-size: .88rem; white-space: pre-wrap; overflow-wrap: anywhere; user-select: all; }
+.personal-interests { max-width: 76ch; line-height: 1.75; }
+.personal-interests p + p { margin-top: .85em; }
 .directory a {
   display: grid;
   grid-template-columns: 32px 27% 1fr auto;
