@@ -64,14 +64,14 @@ h1, h2, h3 { color: var(--ink); text-wrap: balance; }
 h1, h2 { font-weight: 600; }
 h1 { font-size: clamp(1.65rem, 3vw, 2rem); line-height: 1.2; letter-spacing: -.035em; }
 h2 { font-size: clamp(1.18rem, 2vw, 1.32rem); line-height: 1.35; letter-spacing: -.022em; }
-.about a, .facts a, .doi {
+.about a, .facts a, .personal-interests a, .doi {
   color: var(--accent);
   text-decoration: underline;
   text-decoration-color: color-mix(in srgb, currentColor 35%, transparent);
   text-underline-offset: .22em;
   text-decoration-thickness: 1px;
 }
-.about a:hover, .facts a:hover, .doi:hover { text-decoration-color: currentColor; }
+.about a:hover, .facts a:hover, .personal-interests a:hover, .doi:hover { text-decoration-color: currentColor; }
 
 /* Navigation */
 .navbar {

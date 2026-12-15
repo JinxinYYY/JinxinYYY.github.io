@@ -87,10 +87,15 @@ export function Hero() {
             </a>{" "}
             at UC Irvine.
           </p>
+        </div>
+      </section>
+      <section className="about" id="research-interests">
+        <h2>Current research interests</h2>
+        <div>
           <p>
-            My current research interests center on high-performance networking, especially how RDMA and DPDK can help
-            data center networks sustain high throughput while keeping tail latency low. My research
-            also spans wireless networks, stochastic optimization, and machine learning for networked systems.
+            I’m currently focused on high-performance networking. I’m especially interested in how
+            RDMA and DPDK can help data center networks sustain high throughput while keeping tail latency low.
+            My research also spans wireless networks, stochastic optimization, and machine learning for networked systems.
           </p>
         </div>
       </section>

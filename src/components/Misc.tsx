@@ -15,8 +15,14 @@ export function Misc() {
           form of divination. I’m particularly drawn to the Ziping (<span lang="zh-Hans">子平</span>)
           and Mangpai (<span lang="zh-Hans">盲派</span>) schools.
         </p>
-        <p>Another interest of mine is trading options on U.S. stocks.</p>
-        <p>If any of these topics interest you too, I’d love to hear from you!</p>
+        <p>
+          I trade options on U.S. stocks and study how different options strategies perform as
+          volatility changes and expiration approaches.
+        </p>
+        <p>
+          If you’d like to chat about any of these topics or my{" "}
+          <a href="/#research-interests">current research interests</a>, I’d love to hear from you!
+        </p>
       </div>
       <h2 className="group-title">Contact &amp; profiles</h2>
       <ProfileLinks expanded />
