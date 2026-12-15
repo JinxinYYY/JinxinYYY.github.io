@@ -88,7 +88,7 @@ export function Hero() {
             at UC Irvine.
           </p>
           <p>
-            I’m interested in high-performance networking, especially how RDMA and DPDK can help
+            My current research interests center on high-performance networking, especially how RDMA and DPDK can help
             data center networks sustain high throughput while keeping tail latency low. My research
             also spans wireless networks, stochastic optimization, and machine learning for networked systems.
           </p>
