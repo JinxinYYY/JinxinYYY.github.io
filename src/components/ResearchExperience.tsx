@@ -76,8 +76,8 @@ export function ResearchExperience() {
             />
           </div>
           <h3>Changjiang Securities</h3>
-          <p className="role">Upcoming Internship</p>
-          <p className="facts">Area of interest · Developing low-latency trading systems in C++</p>
+          <p className="period"><time dateTime="2026-12">2026.12</time>–Present</p>
+          <p className="role">Low-Latency Trading Systems Engineering Intern (C++)</p>
         </article>
       </section>
 
