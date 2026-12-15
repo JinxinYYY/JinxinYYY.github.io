@@ -65,7 +65,7 @@ export function Hero() {
             <a href="https://users.soe.ucsc.edu/~hamid/index.html" target="_blank" rel="noreferrer">
               Prof. Hamid Sadjadpour
             </a>
-            . I am currently a research intern at the University of California, Irvine, working with{" "}
+            . From June to August 2026, I was a research intern at the University of California, Irvine, working with{" "}
             <a href="https://sites.google.com/uci.edu/yanning-shen/home" target="_blank" rel="noreferrer">
               Prof. Yanning Shen
             </a>

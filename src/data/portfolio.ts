@@ -9,7 +9,6 @@ export type Experience = {
   project?: string;
   bullets: string[];
   tags?: string[];
-  ongoing?: boolean;
 };
 
 export type Education = {
@@ -30,7 +29,7 @@ export const experiences: Experience[] = [
   {
     institution: "University of California, Irvine",
     role: "Research Intern",
-    period: "June 2026–Present",
+    period: "June–August 2026",
     location: "Irvine, California, USA",
     supervisors: [
       { name: "Prof. Yanning Shen", url: "https://sites.google.com/uci.edu/yanning-shen/home" },
@@ -39,7 +38,6 @@ export const experiences: Experience[] = [
     bullets: [
       "Graph-based machine learning for intelligent communication and networked systems.",
     ],
-    ongoing: true,
   },
   {
     institution: "University of California, Santa Cruz",
