@@ -1,5 +1,6 @@
-import { Building2 } from "lucide-react";
 import { education, experiences } from "../data/portfolio";
+
+const companyLogo = "https://companieslogo.com/img/orig/000783.SZ-3fdf0646.png?t=1750223651";
 
 function institutionLogo(institution: string) {
   if (institution.includes("Leeds")) {
@@ -61,7 +62,19 @@ export function ResearchExperience() {
       <section id="industry">
         <h2 className="group-title">Industry Experience</h2>
         <article className="entry">
-          <div className="institution-mark industry-mark"><Building2 size={30} strokeWidth={1.5} /></div>
+          <div className="institution-mark">
+            <img
+              className="company-logo"
+              alt=""
+              width="44"
+              height="44"
+              referrerPolicy="no-referrer"
+              src={import.meta.env.DEV ? companyLogo : "/logos/changjiang.png"}
+              onError={({ currentTarget }) => {
+                if (currentTarget.src !== companyLogo) currentTarget.src = companyLogo;
+              }}
+            />
+          </div>
           <h3>Changjiang Securities</h3>
           <p className="role">Upcoming Internship</p>
           <p className="facts">Area of interest · Developing low-latency trading systems in C++</p>

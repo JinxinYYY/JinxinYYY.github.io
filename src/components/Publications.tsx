@@ -52,8 +52,8 @@ export function Publications() {
         <div>
           <h2>
             <a href="https://ieeexplore.ieee.org/document/11615272" target="_blank" rel="noreferrer">
-              Status Updating in Two-Way Delay Systems With Preemption{" "}
-              <ArrowUpRight size={21} aria-hidden="true" />
+              Status Updating in Two-Way Delay Systems With Preemption{"\u00A0"}
+              <ArrowUpRight size={17} aria-hidden="true" />
             </a>
           </h2>
           <p><strong>J. Yang</strong>, M. Moltafet, and H. R. Sadjadpour</p>
