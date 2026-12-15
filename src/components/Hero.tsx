@@ -57,19 +57,19 @@ export function Hero() {
             </a>
             .
           </p>
-          <p>Previously, I was a research intern at the University of California, Santa Cruz, working with{" "}
+          <p>Previously, I worked as a research intern with{" "}
             <a href="https://mohammad-moltafet.github.io/my-website/" target="_blank" rel="noreferrer">
               Prof. Mohammad Moltafet
             </a>{" "}
             and{" "}
             <a href="https://users.soe.ucsc.edu/~hamid/index.html" target="_blank" rel="noreferrer">
               Prof. Hamid Sadjadpour
-            </a>
-            . From June to August 2026, I was a research intern at the University of California, Irvine, working with{" "}
+            </a>{" "}
+            at UC Santa Cruz and with{" "}
             <a href="https://sites.google.com/uci.edu/yanning-shen/home" target="_blank" rel="noreferrer">
               Prof. Yanning Shen
-            </a>
-            .
+            </a>{" "}
+            at UC Irvine.
           </p>
           <p>
             My research interests include wireless networks, stochastic optimization, and machine learning for
