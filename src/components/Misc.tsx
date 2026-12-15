@@ -7,8 +7,8 @@ export function Misc() {
       <h2 className="group-title">Personal interests</h2>
       <div className="personal-interests">
         <p>
-          I’m interested in religious studies. I took refuge in the Three Jewels at Wenshu Monastery
-          in Chengdu.
+          I’m interested in religious studies. When I was 19, I took refuge in the Three Jewels
+          at Wenshu Monastery in Chengdu.
         </p>
         <p>
           I also enjoy learning about BaZi (<span lang="zh-Hans">八字</span>), a traditional Chinese
