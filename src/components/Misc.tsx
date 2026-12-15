@@ -8,8 +8,8 @@ export function Misc() {
       <div className="personal-interests">
         <p>
           I’m interested in religious studies, particularly Tibetan Buddhism, the broader Mahāyāna
-          tradition, Theravāda Buddhism, and Hinduism. I took refuge in the Three Jewels at Wenshu
-          Monastery in Chengdu when I was 19.
+          tradition, Theravāda Buddhism, and Hinduism. I took refuge in the Three Jewels at Wenshu Temple
+          in Chengdu when I was 19.
         </p>
         <p>
           I also enjoy learning about BaZi (<span lang="zh-Hans">八字</span>), a traditional Chinese
