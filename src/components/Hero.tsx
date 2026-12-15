@@ -65,7 +65,7 @@ export function Hero() {
             <a href="https://users.soe.ucsc.edu/~hamid/index.html" target="_blank" rel="noreferrer">
               Prof. Hamid Sadjadpour
             </a>{" "}
-            at UC Santa Cruz and with{" "}
+            at UC Santa Cruz and then with{" "}
             <a href="https://sites.google.com/uci.edu/yanning-shen/home" target="_blank" rel="noreferrer">
               Prof. Yanning Shen
             </a>{" "}
